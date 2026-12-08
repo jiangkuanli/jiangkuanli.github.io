@@ -35,8 +35,8 @@ redirect_from:
 {% endcomment %}
 
 # 🔥 News
-- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to [Neurocomputing](https://www.sciencedirect.com/journal/neurocomputing)! 🍀 Wish us luck!
-- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to [Expert Systems with Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications)! 🍀 Wish us luck!
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to Neurocomputing! 🍀 Wish us luck!
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to Expert Systems with Applications! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 Named an Outstanding Graduate Student at UESTC!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 Our patent on parameter memory routing for continual visual recognition was published ([CN123117199A](http://epub.cnipa.gov.cn/patent/CN123117199A)).
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉🎉 Three papers were submitted to CVPR 2027! 🍀 Wish us luck!
