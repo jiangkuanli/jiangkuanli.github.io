@@ -41,7 +41,6 @@ redirect_from:
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 Our patent on parameter memory routing for continual visual recognition was published ([CN123117199A](http://epub.cnipa.gov.cn/patent/CN123117199A)).
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉🎉 Three papers were submitted to CVPR 2027! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.10*]</span> &nbsp;🎉 Received a Second-Class Graduate Academic Scholarship at UESTC for the second consecutive year!
-- <span style="color:#B00C00">[*2026.09*]</span> &nbsp;🎉🎉 Three papers were submitted to ICLR 2027! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.09*]</span> &nbsp;🎉 CNIPA accepted our continual visual recognition patent application (No. 2026114194626).
 - <span style="color:#B00C00">[*2026.05*]</span> &nbsp;🎉🎉 One manuscript was submitted to IEEE Transactions on Multimedia (TMM)! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.04*]</span> &nbsp;🎉 Our patent on wavelet-enhanced test-time adaptation was published ([CN121837669A](http://epub.cnipa.gov.cn/patent/CN121837669A)).
@@ -55,7 +54,6 @@ redirect_from:
 - [<span style="color:#1e90ff">Neurocomputing, SCI Q2</span>] One manuscript submitted to Neurocomputing — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">Expert Systems with Applications, SCI Q1</span>] One manuscript submitted to Expert Systems with Applications — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">CVPR 2027, CCF-A</span>] Three papers submitted to CVPR 2027 — <span style="color:#ff0000"><i>Under Review</i></span>
-- [<span style="color:#1e90ff">ICLR 2027, CCF-A</span>] Three papers submitted to ICLR 2027 — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">TMM, CCF-A</span>] One paper submitted to TMM — <span style="color:#ff0000"><i>Under Review</i></span>
 
 
