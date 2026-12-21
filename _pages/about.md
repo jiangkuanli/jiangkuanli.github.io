@@ -35,7 +35,7 @@ redirect_from:
 {% endcomment %}
 
 # 🔥 News
-- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to Neurocomputing! 🍀 Wish us luck!
+- <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to Applied Soft Computing! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.12*]</span> &nbsp;🎉🎉 One manuscript was submitted to Expert Systems with Applications! 🍀 Wish us luck!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 Named an Outstanding Graduate Student at UESTC!
 - <span style="color:#B00C00">[*2026.11*]</span> &nbsp;🎉 Our patent on parameter memory routing for continual visual recognition was published ([CN123117199A](http://epub.cnipa.gov.cn/patent/CN123117199A)).
@@ -51,7 +51,7 @@ redirect_from:
 
 # 📝 Publications
 
-- [<span style="color:#1e90ff">Neurocomputing, SCI Q2</span>] One manuscript submitted to Neurocomputing — <span style="color:#ff0000"><i>Under Review</i></span>
+- [<span style="color:#1e90ff">Applied Soft Computing, SCIE, CAS Q2</span>] One manuscript submitted to Applied Soft Computing — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">Expert Systems with Applications, SCI Q1</span>] One manuscript submitted to Expert Systems with Applications — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">CVPR 2027, CCF-A</span>] Three papers submitted to CVPR 2027 — <span style="color:#ff0000"><i>Under Review</i></span>
 - [<span style="color:#1e90ff">TMM, CCF-A</span>] One paper submitted to TMM — <span style="color:#ff0000"><i>Under Review</i></span>
